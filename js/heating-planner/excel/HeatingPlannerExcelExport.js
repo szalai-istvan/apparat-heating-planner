@@ -100,7 +100,7 @@ function fillPrices(context) {
         HeatingPlannerConstants.prices.panels.F400,
         HeatingPlannerConstants.prices.tElement, // 16-10-16 PPSU
         HeatingPlannerConstants.prices.confusor, // 16-10 PPSU
-        HeatingPlannerConstants.prices.eurokonusz, // 10-10 PPSU
+        HeatingPlannerConstants.prices.extension, // 10-10 PPSU
         HeatingPlannerConstants.prices.tube, // 16x2 szigetelt cső
         HeatingPlannerConstants.prices.eurokonusz, // 16x2 -3/4" eurokónusz
         HeatingPlannerConstants.prices.collectorTypes._2circuits, // 2 körös osztógyűjtő
